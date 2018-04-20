@@ -10,4 +10,4 @@ WebServiceDataProvider是一个用于动态调用WebService的C#类库，使用�
 
 ***
 
-**下一节：[简介](https://github.com/iamscottxu/WebServiceDataProvider/wiki/简介)**
+* **下一节：[简介](https://github.com/iamscottxu/WebServiceDataProvider/wiki/简介)**

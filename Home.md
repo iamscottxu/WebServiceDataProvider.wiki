@@ -7,3 +7,7 @@ WebServiceDataProvider是一个用于动态调用WebService的C#类库，使用�
 如果你希望快速学习如何使用，请直接阅读 [Readme](https://github.com/iamscottxu/WebServiceDataProvider/blob/master/README.md) ,并参考Visual Studio的智能提示编写代码。<br>
 <br>
 如果有任何问题请提Issus，我会及时解答，我的邮箱是 xyc0714@aliyun.com 。
+
+***
+
+**下一节：[简介](https://github.com/iamscottxu/WebServiceDataProvider/wiki/简介)**
